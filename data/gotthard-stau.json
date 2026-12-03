@@ -1,28 +1,18 @@
 {
- "checked": "2026-12-03T18:31:02+00:00",
+ "checked": "2026-12-03T19:45:47+00:00",
  "ok": true,
  "fehler": null,
  "sued": {
-  "stau": true,
-  "ab": "Seelisberg-Tunnel",
-  "bis": "Altdorf",
-  "km": null,
-  "minuten": null,
-  "text": "Aufgehoben: A2 Luzern -> Gotthard zwischen Tunnel Seelisberg-Tunnel und Autobahndreieck Verzweigung Altdorf Sachlage: stockender Verkehr Ursache: Verkehrsüberlastung"
+  "stau": false
  },
  "nord": {
-  "stau": true,
-  "ab": "Gotthard",
-  "bis": "Altdorf",
-  "km": null,
-  "minuten": null,
-  "text": "Aufgehoben: A2 Gotthard -> Luzern zwischen Raststätte Gotthard und Autobahndreieck Verzweigung Altdorf Sachlage: Stau Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 15 Die Strecke Verzweigung Altdorf - Seelisberg-Tunnel ist gesperrt"
+  "stau": false
  },
  "h2": {
   "stau": false
  },
  "tunnel": "Freigegeben: A2 Chiasso <-> Gotthard Tunnel Gotthard-Tunnel Sachlage: Tunnel gesperrt Ursache: Pannenfahrzeug Bergungsarbeiten Dauer: voraussichtlich 03.12.2026 23:00 bis 04.12.2026 01:00 Bergung eines defekten Lastwagens",
  "weitere": [
-  "Freigegeben: A2 Gotthard -> Luzern zwischen Autobahndreieck Verzweigung Altdorf und Tunnel Seelisberg-Tunnel Sachlage: Tunnel gesperrt Ursache: Unfall empfohlene Umleitung: Für Reisende aus Richtung Gotthard in Richtung Basel / Luzern ab Verzweigung A2 Altdorf via A4 / A14."
+  "Aufgehoben: A2 Gotthard -> Luzern zwischen Autobahndreieck Verzweigung Altdorf und Tunnel Seelisberg-Tunnel Sachlage: Tunnel gesperrt Ursache: Unfall empfohlene Umleitung: Für Reisende aus Richtung Gotthard in Richtung Basel / Luzern ab Verzweigung A2 Altdorf via A4 / A14."
  ]
 }
