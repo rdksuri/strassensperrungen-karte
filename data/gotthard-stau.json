@@ -1,12 +1,17 @@
 {
- "checked": "2026-12-03T16:45:46+00:00",
+ "checked": "2026-12-03T17:15:44+00:00",
  "ok": true,
  "fehler": null,
  "sued": {
   "stau": false
  },
  "nord": {
-  "stau": false
+  "stau": true,
+  "ab": "Altdorf",
+  "bis": null,
+  "km": null,
+  "minuten": null,
+  "text": "Freigegeben: A2 Gotthard -> Luzern Autobahndreieck Verzweigung Altdorf Sachlage: Stau in der Ausfahrt Ursache: Verkehrsüberlastung Seelisber-Tunnel gesperrt"
  },
  "h2": {
   "stau": false
