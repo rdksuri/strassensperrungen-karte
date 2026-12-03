@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-03T18:01:15+00:00",
+ "checked": "2026-12-03T18:25:59+00:00",
  "ok": true,
  "fehler": null,
  "sued": {
@@ -8,7 +8,7 @@
   "bis": "Altdorf",
   "km": null,
   "minuten": null,
-  "text": "Freigegeben: A2 Luzern -> Gotthard zwischen Tunnel Seelisberg-Tunnel und Autobahndreieck Verzweigung Altdorf Sachlage: Stau Ursache: Verkehrsüberlastung"
+  "text": "Freigegeben: A2 Luzern -> Gotthard zwischen Tunnel Seelisberg-Tunnel und Autobahndreieck Verzweigung Altdorf Sachlage: stockender Verkehr Ursache: Verkehrsüberlastung"
  },
  "nord": {
   "stau": true,
@@ -16,7 +16,7 @@
   "bis": "Altdorf",
   "km": null,
   "minuten": null,
-  "text": "Freigegeben: A2 Gotthard -> Luzern zwischen Raststätte Gotthard und Autobahndreieck Verzweigung Altdorf Sachlage: Stau Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 15 Die Strecke Verzweigung Altdorf - Seelisberg-Tunnel ist gesperrt"
+  "text": "Aufgehoben: A2 Gotthard -> Luzern zwischen Raststätte Gotthard und Autobahndreieck Verzweigung Altdorf Sachlage: Stau Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 15 Die Strecke Verzweigung Altdorf - Seelisberg-Tunnel ist gesperrt"
  },
  "h2": {
   "stau": false
