@@ -1,12 +1,17 @@
 {
- "checked": "2026-12-03T15:45:44+00:00",
+ "checked": "2026-12-03T16:31:01+00:00",
  "ok": true,
  "fehler": null,
  "sued": {
   "stau": false
  },
  "nord": {
-  "stau": false
+  "stau": true,
+  "ab": "Altdorf",
+  "bis": "Seelisberg-Tunnel",
+  "km": null,
+  "minuten": null,
+  "text": "Freigegeben: A2 Gotthard -> Luzern zwischen Autobahndreieck Verzweigung Altdorf und Tunnel Seelisberg-Tunnel Sachlage: Stau Ursache: Verkehrsüberlastung Seeisberg-Tunnel gesperrt infolge Unfall"
  },
  "h2": {
   "stau": false
