@@ -1,17 +1,12 @@
 {
- "checked": "2026-12-06T15:01:17+00:00",
+ "checked": "2026-12-06T16:01:12+00:00",
  "ok": true,
  "fehler": null,
  "sued": {
   "stau": false
  },
  "nord": {
-  "stau": true,
-  "ab": "Altdorf",
-  "bis": null,
-  "km": null,
-  "minuten": null,
-  "text": "Aufgehoben: A2 Gotthard -> Luzern Autobahndreieck Verzweigung Altdorf Sachlage: Stau in der Ausfahrt Ursache: Verkehrsüberlastung"
+  "stau": false
  },
  "h2": {
   "stau": false
