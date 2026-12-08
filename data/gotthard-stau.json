@@ -1,14 +1,14 @@
 {
- "checked": "2026-12-08T20:30:58+00:00",
+ "checked": "2026-12-08T21:15:43+00:00",
  "ok": true,
  "fehler": null,
  "sued": {
   "stau": true,
-  "ab": "Amsteg",
+  "ab": "Wassen",
   "bis": "Göschenen",
-  "km": 5.0,
+  "km": 3.0,
   "minuten": null,
-  "text": "Freigegeben: A2 Luzern -> Gotthard zwischen Anschluss Amsteg und Anschluss Göschenen Sachlage: Stau Länge [km] 5.0 Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 50 Auf mehreren Abschnitten. Emfohlene Alternativroute via A13 San Bernardino-Tunnel"
+  "text": "Freigegeben: A2 Luzern -> Gotthard zwischen Anschluss Wassen und Anschluss Göschenen Sachlage: Stau Länge [km] 3.0 Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 30"
  },
  "nord": {
   "stau": false
