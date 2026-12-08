@@ -1,14 +1,14 @@
 {
- "checked": "2026-12-08T15:45:54+00:00",
+ "checked": "2026-12-08T15:59:57+00:00",
  "ok": true,
  "fehler": null,
  "sued": {
   "stau": true,
   "ab": "Altdorf",
   "bis": "Göschenen",
-  "km": 16.0,
+  "km": 17.0,
   "minuten": null,
-  "text": "Freigegeben: A2 Luzern -> Gotthard zwischen Autobahndreieck Verzweigung Altdorf und Anschluss Göschenen Sachlage: Stau Länge [km] 16 Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 165 Auf mehreren Abschnitten. Emfohlene Alternativroute via A13 San Bernardino-Tunnel Zusätzlich für Reisende nach Italien (I) empfohlene Alternativroute via A9 Simplon / Gd. St.Bernhard"
+  "text": "Freigegeben: A2 Luzern -> Gotthard zwischen Autobahndreieck Verzweigung Altdorf und Anschluss Göschenen Sachlage: Stau Länge [km] 17.0 Ursache: Verkehrsüberlastung Zusatz 1: Zeitverlust Anz. [min] 170 Auf mehreren Abschnitten. Emfohlene Alternativroute via A13 San Bernardino-Tunnel Zusätzlich für Reisende nach Italien (I) empfohlene Alternativroute via A9 Simplon / Gd. St.Bernhard"
  },
  "nord": {
   "stau": false
@@ -16,7 +16,7 @@
  "h2": {
   "stau": false
  },
- "tunnel": null,
+ "tunnel": "Freigegeben: A2 Chiasso <-> Gotthard Tunnel Gotthard-Tunnel Sachlage: Tunnel gesperrt Ursache: Pannenfahrzeug",
  "weitere": [
   "Freigegeben: A2 Luzern -> Gotthard Anschluss Göschenen Sachlage: Einfahrt gesperrt",
   "Freigegeben: A2 Luzern -> Gotthard Anschluss Wassen Sachlage: Einfahrt gesperrt"
