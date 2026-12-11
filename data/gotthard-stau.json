@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T21:01:13+00:00",
+ "checked": "2026-12-11T22:15:43+00:00",
  "ok": true,
  "fehler": null,
  "sued": {
@@ -11,6 +11,6 @@
  "h2": {
   "stau": false
  },
- "tunnel": "Aufgehoben: A2 Chiasso <-> Gotthard Tunnel Gotthard-Tunnel Sachlage: Tunnel gesperrt Ursache: Technische Probleme Dauer: voraussichtlich 11.12.2026 21:42",
+ "tunnel": null,
  "weitere": []
 }
