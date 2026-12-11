@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T10:45:43+00:00",
+ "checked": "2026-12-11T11:31:04+00:00",
  "ok": true,
  "fehler": null,
  "sued": {
@@ -12,5 +12,7 @@
   "stau": false
  },
  "tunnel": null,
- "weitere": []
+ "weitere": [
+  "Freigegeben: A2 Luzern -> Gotthard zwischen Tunnel Naxberg-Tunnel und Anschluss Göschenen Sachlage: Verkehrsbehinderung Ursache: Unfall Verkehrsführung: rechter Fahrstreifen gesperrt"
+ ]
 }
