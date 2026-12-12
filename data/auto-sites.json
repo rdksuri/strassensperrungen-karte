@@ -165,11 +165,11 @@
     "link": "https://www.alpen-paesse.ch/de/alpenpaesse/gotthardpass"
   },
   {
-    "id": "alertswiss-POA-1399256724-1",
+    "id": "alertswiss-POA-1399256724-2",
     "name": "Rauchentwicklung",
     "typ": "gefahrengebiet",
-    "lat": 47.160493333333335,
-    "lon": 8.093388333333333,
+    "lat": 47.158215000000006,
+    "lon": 8.11784,
     "pdf": null,
     "details": [
       {
@@ -186,7 +186,7 @@
       },
       {
         "label": "Gemeldet",
-        "value": "Sa., 12.12.2026, 07:20"
+        "value": "Sa., 12.12.2026, 09:44"
       },
       {
         "label": "Quelle",
