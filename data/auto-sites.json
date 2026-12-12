@@ -163,36 +163,5 @@
       }
     ],
     "link": "https://www.alpen-paesse.ch/de/alpenpaesse/gotthardpass"
-  },
-  {
-    "id": "alertswiss-POA-1399256724-2",
-    "name": "Rauchentwicklung",
-    "typ": "gefahrengebiet",
-    "lat": 47.158215000000006,
-    "lon": 8.11784,
-    "pdf": null,
-    "details": [
-      {
-        "label": "Ereignis",
-        "value": "Brand"
-      },
-      {
-        "label": "Schweregrad",
-        "value": "minor"
-      },
-      {
-        "label": "Herausgeber",
-        "value": "Kanton Luzern"
-      },
-      {
-        "label": "Gemeldet",
-        "value": "Sa., 12.12.2026, 09:44"
-      },
-      {
-        "label": "Quelle",
-        "value": "Alertswiss (inoffizieller Feed, siehe Hinweis)"
-      }
-    ],
-    "link": "https://www.alert.swiss"
   }
 ]
