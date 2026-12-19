@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-19T15:45:53+00:00",
+ "checked": "2026-12-19T16:01:25+00:00",
  "ok": true,
  "fehler": null,
  "sued": {
@@ -16,7 +16,7 @@
  "h2": {
   "stau": false
  },
- "tunnel": null,
+ "tunnel": "Freigegeben: A2 Gotthard -> Chiasso Tunnel Gotthard-Tunnel Sachlage: Tunnel gesperrt Ursache: Pannenfahrzeug",
  "weitere": [
   "Aufgehoben: A2 Luzern -> Gotthard Anschluss Wassen Sachlage: Einfahrt gesperrt",
   "Aufgehoben: A2 Luzern -> Gotthard Anschluss Göschenen Sachlage: Einfahrt gesperrt"
