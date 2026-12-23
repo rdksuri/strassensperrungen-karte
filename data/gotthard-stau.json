@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T21:46:00+00:00",
+ "checked": "2026-12-23T22:15:48+00:00",
  "ok": true,
  "fehler": null,
  "sued": {
@@ -12,5 +12,7 @@
   "stau": false
  },
  "tunnel": null,
- "weitere": []
+ "weitere": [
+  "Freigegeben: A2 Gotthard -> Luzern zwischen Anschluss Amsteg und Anschluss Erstfeld Sachlage: Verkehrsbehinderung Ursache: Unfall"
+ ]
 }
