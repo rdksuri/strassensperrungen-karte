@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T09:01:16+00:00",
+ "checked": "2026-12-26T09:16:03+00:00",
  "ok": true,
  "fehler": null,
  "sued": {
@@ -9,12 +9,7 @@
   "stau": false
  },
  "h2": {
-  "stau": true,
-  "ab": "Göschenen",
-  "bis": "Andermatt",
-  "km": null,
-  "minuten": null,
-  "text": "Aufgehoben: H2 Flüelen -> Airolo zwischen Anschluss Göschenen und Ortschaft Andermatt Sachlage: stockender Verkehr Ursache: Verkehrsüberlastung"
+  "stau": false
  },
  "tunnel": null,
  "weitere": []
