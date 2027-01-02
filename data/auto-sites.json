@@ -163,36 +163,5 @@
       }
     ],
     "link": "https://www.alpen-paesse.ch/de/alpenpaesse/gotthardpass"
-  },
-  {
-    "id": "alertswiss-POA-1404980941-1",
-    "name": "Sehr starker Sturm",
-    "typ": "gefahrengebiet",
-    "lat": 46.650329454855196,
-    "lon": 7.966244855195912,
-    "pdf": null,
-    "details": [
-      {
-        "label": "Ereignis",
-        "value": "Sturm"
-      },
-      {
-        "label": "Schweregrad",
-        "value": "moderate"
-      },
-      {
-        "label": "Herausgeber",
-        "value": "Kanton Bern"
-      },
-      {
-        "label": "Gemeldet",
-        "value": "Do., 31.12.2026, 12:03"
-      },
-      {
-        "label": "Quelle",
-        "value": "Alertswiss (inoffizieller Feed, siehe Hinweis)"
-      }
-    ],
-    "link": "https://www.meteoschweiz.admin.ch/"
   }
 ]
