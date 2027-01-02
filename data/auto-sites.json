@@ -165,37 +165,6 @@
     "link": "https://www.alpen-paesse.ch/de/alpenpaesse/gotthardpass"
   },
   {
-    "id": "alertswiss-POA-1404990344-1",
-    "name": "Sehr starker Sturm",
-    "typ": "gefahrengebiet",
-    "lat": 46.90386624309392,
-    "lon": 8.388483535911602,
-    "pdf": null,
-    "details": [
-      {
-        "label": "Ereignis",
-        "value": "Sturm"
-      },
-      {
-        "label": "Schweregrad",
-        "value": "moderate"
-      },
-      {
-        "label": "Herausgeber",
-        "value": "Kanton Nidwalden"
-      },
-      {
-        "label": "Gemeldet",
-        "value": "Do., 31.12.2026, 12:49"
-      },
-      {
-        "label": "Quelle",
-        "value": "Alertswiss (inoffizieller Feed, siehe Hinweis)"
-      }
-    ],
-    "link": "https://www.alert.swiss"
-  },
-  {
     "id": "alertswiss-POA-1404980941-1",
     "name": "Sehr starker Sturm",
     "typ": "gefahrengebiet",
